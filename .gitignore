@@ -1,3 +1,5 @@
 .DS_Store
 *.dSYM/
-01_wordstat/wordstat
+src/wordstat
+src/test.cpp
+src/test
